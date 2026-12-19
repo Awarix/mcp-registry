@@ -1,0 +1,17 @@
+name: mandate-markets
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - trading
+    - crypto
+    - prediction-markets
+    - remote
+about:
+  title: Mandate Markets Statistics
+  description: "Read-only statistics of Mandate Markets: calls traded, their results, and each account's record."
+  icon: https://mandate.markets/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://mandate.markets/mcp
